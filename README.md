@@ -670,7 +670,3 @@ If you find this project useful:
 - Built with the [Model Context Protocol](https://modelcontextprotocol.io)
 - Powered by [Playwright](https://playwright.dev)
 - Inspired by the MCP community
-
----
-
-**Made with ❤️ for browser automation**
